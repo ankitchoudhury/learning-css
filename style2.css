@@ -1,0 +1,52 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    text-decoration: none;
+    box-sizing: border-box;
+    text-transform: capitalize;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+header{
+    background-color: hotpink;
+    height: 200px;
+    text-align: center;
+    
+}
+h2{
+    color: aliceblue;
+    padding:70px;
+    font-size: 40px;
+}
+nav{
+    background-color: black;
+    padding: 22px;
+    padding-left: 38px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    position: sticky;
+    top: 0;
+}
+nav>a{
+    padding: 10px;
+    color: white;
+}
+.content{
+    padding: 50px;
+}
+h4{
+    margin-bottom: 10px;
+}
+p{
+    text-transform: none;
+    font-size: small;
+}
+.caller{
+    position: fixed;
+    bottom: 20px;
+    right:20px;
+
+}
+.caller>img{
+    width: 30px;
+    height: 30px;
+
+}
